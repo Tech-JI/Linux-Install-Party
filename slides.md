@@ -20,7 +20,7 @@ Linux kernel itself does not support many functions, so people bundle software (
 ---
 # Installing Linux
 
-Today, we will help you to install a Linux distribution on your computer. You can choose Ubuntu, one of the most popular Linux distributions; or choose FOCS Debian, a Debian-based distribution which is developed by and for fellow JIers. Also you can choose other distributions.
+Today, we will help you to install a Linux distribution on your computer. You can choose Ubuntu, one of the most popular Linux distributions. Also you can choose other distributions.
 
 ### Notes for macOS users
 
@@ -36,39 +36,9 @@ Screenshot from LinusTechTips
 
 ---
 
-# FOCS Debian
+## Advertisement
 
-- Features a similar interface to Windows 10. Windows users will feel at home
-- Developed from base system to avoid redundant software as in official Debian images
-- Aims to lower the time spent by students on installing software during labs
-- Has the following software pre-installed:
 
-<table style="display: block; margin: 0 auto;"><tr>
-<td>
-<img   height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/c02ddb98-80e8-4d07-a80a-a68c84349761" >
-</td>
-<td>
-<img  height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/69f0b790-4c42-4b7e-b979-f4d6bf509e43">
-</td>
-<td>
-<img  height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/0d4d48e3-065a-46e4-88bf-0a92c6376004">
-</td>
-<td>
-<img height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/54ce2410-b9c4-48b2-b46e-1e0c6dd3728b">
-</td>
-<td>
-<img  height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/84f54de9-6904-4157-8647-880f234d61dc">
-</td>
-<td>
-<img  height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/a5cd4c8f-1d49-443e-a5c9-6605a5da384d">
-</td>
-<td>
-<img  height="100" src="https://github.com/Bunyod-Suvonov/linuxParty/assets/109164894/0949216b-3fd3-467b-8b86-b6011468b393">
-</td>
-
-</tr></table> 
-
----
 
 # Benefits of having a Linux system
 
@@ -133,13 +103,13 @@ You can also use SJTU Mirror at https://mirrors.sjtug.sjtu.edu.cn
 
 Linux is pretty much designed around a command-line *shell* (think of it as a far more powerful version of `cmd`). In order to master Linux, some basic shell knowledge is necessary.
 
-To launch a command-line shell, you may press **Ctrl**+**Alt**+**T** on Ubuntu and FOCS Debian; or you may find the application named `Terminal` in the application grid. macOS users may find themselves acquainted with the Terminal app.
+To launch a command-line shell, you may press **Ctrl**+**Alt**+**T** on Ubuntu; or you may find the application named `Terminal` in the application grid. macOS users may find themselves acquainted with the Terminal app.
 
 
 ---
 # Package Manager and installing software
 
-Most distribution have a built-in App Store based on some **package managers**. It is easy to use UI but some operations still need your CLI. Package managers automatically connect to a central software repository (you may need to change it to a mirror in China), download and install software for you. For Ubuntu and FOCS Debian, the package manager used is apt. Software installation is made easy and straightforward with the presence of package managers.
+Most distribution have a built-in App Store based on some **package managers**. It is easy to use UI but some operations still need your CLI. Package managers automatically connect to a central software repository (you may need to change it to a mirror in China), download and install software for you. For Ubuntu and Debian, the package manager used is apt. Software installation is made easy and straightforward with the presence of package managers.
 
 - To install software, run `sudo apt install <software-name>`
 - To upgrade the system, run `sudo apt update && sudo apt upgrade`
@@ -161,7 +131,7 @@ MATLAB, Mathematica, Vivado, feishu, QQ and many other softwares officially supp
 - Solidworks -> *FreeCAD*, or check https://github.com/cryinkfly/SOLIDWORKS-for-Linux
 - Games not support Linux -> *Lutris*
 
-*softwares* in bold are open source.
+*softwares* in italic are open source.
 
 ---
 
